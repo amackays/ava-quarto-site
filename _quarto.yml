@@ -26,7 +26,7 @@ website:
         text: CV
   page-footer:
     background: light # or `dark`
-    left: Copyright 2025, Ava Mackay-Smith
+    left: Copyright 2025-27, Ava Mackay-Smith
     right: This website is built with {{< fa heart title="a heart" >}}, [{{< fa brands github title="GitHub logo" >}}](https://github.com/amackays/ava-quarto-site){target=_blank}, [{{< fa brands r-project title="R Project" >}}](https://www.r-project.org/about.html){target=_blank} and [Quarto](https://quarto.org/){target=_blank}
 
 

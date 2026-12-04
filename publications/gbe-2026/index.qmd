@@ -1,0 +1,61 @@
+---
+title: "<em>de novo</em> Assembly of five Highly Contiguous <em>Heliconius</em>
+Butterfly Genomes With Long-Read Sequencing Alone"
+date: "2026-07-11"
+freeze: true
+engine: knitr
+image: featured.jpg 
+categories:
+  - insect genetics
+  - genome assembly
+  - comparative genomics
+params:
+  authors: "<b>Mackay-Smith A</b>, Alexander GC, McMillan WO, Martin A, Wray GA"
+  year: 2026
+  title: "<em>de novo</em> Assembly of five Highly Contiguous <em>Heliconius</em>
+Butterfly Genomes With Long-Read Sequencing Alone"
+  publication: "<em>Genome Biology and Evolution</em> 18 (7): evag171"
+  doi: https://doi.org/10.1093/gbe/evag171
+---
+
+<!-- remove metadata section -->
+
+```{css, echo = FALSE}
+#title-block-header.quarto-title-block.default .quarto-title-meta {
+    display: none;
+}
+```
+
+:::::: columns
+::: {.column width="30%"}
+[![](./featured.jpg)](https://doi.org/10.1038/s41588-021-00900-4)
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="65%"}
+```{r}
+#| echo: false
+htmltools::HTML(
+  glue::glue("{params$authors} ({params$year}) {params$title}. {params$publication}  <a href='{params$doi}' target='_blank'>{params$doi}.</a>")
+)
+```
+
+<br>
+
+
+
+
+
+
+
+
+
+ Rapidly decreasing costs of sequencing whole genomes have caused a boom in genomic resources for many species. However, many key nonmodel systems that were sequenced early in the genomic revolution lack assemblies that reflect the quality and contiguity that are routine with current technology. Some of these “early for assembly, late for contiguity” genomes belong to the butterfly genus *Heliconius*, a remarkably fruitful clade for exploring questions of phenotypic mimicry, speciation dynamics, and population genetics. We de novo assembled five new reference genomes of *Heliconius* butterflies based on PacBio HiFi sequencing: two subspecies of *H. erato*, two subspecies of *H. melpomene*, and a closely related species, *H. numata*. While independent assemblies of multiple subspecies are already a valuable resource, these specific genomes are important for exploration of the genomic basis of mimicry, because the four *H. erato* and *H. melpomene* genomes represent two pairs of *H. erato/H. melpomene* local comimics. These genomes prove to be high quality (merqury quality score 51 to 58) and approach completeness (\>98% BUSCO complete genes) over a lower number of longer contigs than earlier *Heliconius* genomes, illustrating how PacBio long-read technology alone can unlock untapped genomic resources. This set of high-quality, uniformly processed genomes represents an important resource for exploring the genomics of adaptation, hybridization, and speciation. 
+
+To access the raw read data, assembled genomes, and NCBI EGAPx annotations associated with this publication, please visit <https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1405132/>.
+:::
+::::::
+
+------------------------------------------------------------------------
